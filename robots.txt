@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jellyfill.johhnrobert2026.workers.dev/sitemap.xml
